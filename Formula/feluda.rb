@@ -1,25 +1,25 @@
 class Feluda < Formula
   desc "Terminal UI for the Feluda AI code reviewer"
   homepage "https://github.com/feluda-sh/cli"
-  version "1.0.2"
+  version "1.0.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/feluda-sh/feluda-releases/releases/download/v1.0.2/feluda-aarch64-apple-darwin.tar.xz"
-      sha256 "485a1a6d6f9c24a8f116c1844fcb320dd189c36ec4f2c4b777a48450df8540b1"
+      url "https://github.com/feluda-sh/feluda-releases/releases/download/v1.0.3/feluda-aarch64-apple-darwin.tar.xz"
+      sha256 "70534d7dceb7f9042a28436ce2617f1c1303027149dfbb373e61d8db1f528b5a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/feluda-sh/feluda-releases/releases/download/v1.0.2/feluda-x86_64-apple-darwin.tar.xz"
-      sha256 "dbcfb7d4c8f7b55bc031cdfc20e59e152170b81be72cdcbfe31545d2905a005e"
+      url "https://github.com/feluda-sh/feluda-releases/releases/download/v1.0.3/feluda-x86_64-apple-darwin.tar.xz"
+      sha256 "cc967af4ffeff819046a61e70462a2b145d20a281b5afdc628652dbf5d13c2bc"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/feluda-sh/feluda-releases/releases/download/v1.0.2/feluda-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8f52d8eb2f18ed888dba8d6bf18e874bf8778b66c238b33c9dbd3421c586b80f"
+      url "https://github.com/feluda-sh/feluda-releases/releases/download/v1.0.3/feluda-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2cb37b005378fe42fe6479098e97d860b2fe1bd589fcdd54abe646eaa6fc9252"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/feluda-sh/feluda-releases/releases/download/v1.0.2/feluda-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e8e3789b4ac20a526b2853b604a9987f0120bc4ef4ed0bf8c977a5bcdf6f0a1d"
+      url "https://github.com/feluda-sh/feluda-releases/releases/download/v1.0.3/feluda-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4fcf9def53668e581683d078c6635276924707380ae0f75a3c5172723c4e922d"
     end
   end
   license "Apache-2.0"
